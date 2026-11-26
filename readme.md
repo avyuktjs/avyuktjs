@@ -2,7 +2,7 @@
 
 
 
-### Hi, I'm Vishal
+### Hi, I'm Avyukt
 
 15-year-old from Maharashtra, India. I use Arch btw and spend my time learning how to build software and tweaking my setup.
 
